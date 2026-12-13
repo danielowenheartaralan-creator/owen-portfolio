@@ -6,27 +6,42 @@ export default function Home() {
   const projects = [
     {
       title: "Student Expense Tracker",
-      description: "A Java application that tracks student expenses and organizes spending by category.",
+      description:
+        "A Java application that tracks student expenses and organizes spending by category.",
       technologies: "Java • Java Swing",
     },
     {
       title: "Personal Portfolio",
-      description: "A personal website showcasing my background, skills, and projects.",
+      description:
+        "A personal website showcasing my background, skills, and projects.",
       technologies: "Next.js • JavaScript • Tailwind CSS",
     },
     {
       title: "Android Planet App",
-      description: "An Android learning project featuring information about different planets.",
+      description:
+        "An Android learning project featuring information about different planets.",
       technologies: "Android Studio • Kotlin",
     },
   ];
 
 
   const skills = [
-    { title: "Programming", description: "Java, JavaScript, and basic programming concepts." },
-    { title: "Web Development", description: "HTML, CSS, React, and Next.js." },
-    { title: "Database", description: "MySQL and database fundamentals." },
-    { title: "Tools", description: "VS Code, Android Studio, and Git." },
+    {
+      title: "Programming",
+      description: "Java, JavaScript, and basic programming concepts.",
+    },
+    {
+      title: "Web Development",
+      description: "HTML, CSS, React, and Next.js.",
+    },
+    {
+      title: "Database",
+      description: "MySQL and database fundamentals.",
+    },
+    {
+      title: "Tools",
+      description: "VS Code, Android Studio, and Git.",
+    },
   ];
 
 
@@ -41,8 +56,6 @@ export default function Home() {
 
   return (
     <main className="min-h-screen bg-[#f7efe3] text-[#3b2418]">
-
-
       {/* HERO SECTION */}
       <section
         id="home"
@@ -97,7 +110,6 @@ export default function Home() {
         </div>
 
 
-        {/* PROFILE PHOTO */}
         <div className="flex w-full justify-center md:w-1/3">
           <Image
             src="/daniel.png"
@@ -145,7 +157,7 @@ export default function Home() {
             {interests.map((interest) => (
               <span
                 key={interest}
-                className="rounded-full border border-[#6f4e37] px-5 py-3 text-sm text-[#3b2418]"
+                className="rounded-full border border-[#6f4e37] px-5 py-3 text-sm text-[#3b2418] transition hover:bg-[#6f4e37] hover:text-white"
               >
                 {interest}
               </span>
@@ -177,6 +189,8 @@ export default function Home() {
                 <h3 className="mb-3 text-xl font-bold">
                   {skill.title}
                 </h3>
+
+
                 <p className="leading-7 text-[#6f4e37]">
                   {skill.description}
                 </p>
@@ -250,8 +264,6 @@ export default function Home() {
           </a>
         </div>
       </section>
-
-
     </main>
   );
 }
