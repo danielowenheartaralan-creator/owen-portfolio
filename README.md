@@ -85,3 +85,25 @@ GitHub: [danielowenheartaralan-creator](https://github.com/danielowenheartaralan
 
 
 Brewing Ideas, Building Dreams ☕
+
+## Screenshots
+
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+
+### About Page
+![About Page](screenshots/about.png)
+
+
+### Projects Page
+![Projects Page](screenshots/projects.png)
+
+
+### Contact Page
+![Contact Page](screenshots/contact.png)
+
+
+### Mobile Navigation
+![Mobile Navigation](screenshots/mobile-navigation.png)
