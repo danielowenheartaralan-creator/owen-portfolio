@@ -2,30 +2,32 @@ import SkillBadge from "../../components/SkillBadge";
 import InfoCard from "../../components/InfoCard";
 import HighlightCard from "../../components/HighlightCard";
 
+
 export default function About() {
   const skills = [
-  "Java",
-  "JavaScript",
-  "HTML",
-  "CSS",
-  "React",
-  "Next.js",
-  "Kotlin",
-  "MySQL",
-];
+    "Java",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "React",
+    "Next.js",
+    "Kotlin",
+    "MySQL",
+  ];
 
-const interests = [
-  "Coffee",
-  "Technology",
-  "Programming",
-  "Gaming",
-  "Music",
-  "Learning New Things",
-];
+
+  const interests = [
+    "Coffee",
+    "Technology",
+    "Programming",
+    "Gaming",
+    "Music",
+    "Learning New Things",
+  ];
+
 
   return (
     <main className="min-h-screen bg-[#f7efe3] text-[#3b2418]">
-
       <section className="mx-auto max-w-5xl px-8 py-20">
         <p className="mb-3 text-sm tracking-[4px] text-[#6f4e37]">
           GET TO KNOW ME
@@ -53,13 +55,37 @@ const interests = [
         </div>
 
 
+        <div className="mt-10 rounded-2xl border border-[#e8d5bd] bg-white p-8 shadow-md">
+          <h2 className="mb-4 text-2xl font-bold">
+            My Professional Interests
+          </h2>
+
+
+          <p className="leading-8 text-[#6f4e37]">
+            I'm interested in software development, web development,
+            and cybersecurity. I enjoy exploring how technology
+            works, solving programming problems, and creating
+            useful digital solutions. My goal is to continue
+            developing my technical knowledge and gain experience
+            through future projects.
+          </p>
+        </div>
+
+
         <div className="mt-12 grid gap-8 md:grid-cols-2">
           <InfoCard
-  title="Education"
-  description="Bachelor of Science in Information Technology at Holy Cross of Davao College."
-/>
+            title="Education"
+            description="Bachelor of Science in Information Technology at Holy Cross of Davao College."
+          />
 
-          {/* SKILLS */}
+
+          <HighlightCard
+            title="Career Goals"
+            value="Aspiring Software Developer | Exploring Cybersecurity and Web Development"
+          />
+        </div>
+
+
         <div className="mt-12">
           <h2 className="mb-5 text-2xl font-bold">
             My Technical Skills
@@ -71,13 +97,6 @@ const interests = [
               <SkillBadge key={skill} skill={skill} />
             ))}
           </div>
-
-        </div>
-
-          <HighlightCard
-  title="Career Goals"
-  value="Aspiring Software Developer | Exploring Cybersecurity and Web Development"
-/>
         </div>
 
 
