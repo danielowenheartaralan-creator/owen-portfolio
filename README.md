@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ☕ Daniel's Personal Portfolio
+
+
+Welcome to my personal portfolio! I'm Daniel, an Information Technology student who loves coffee, technology, and creating digital experiences.
+
+
+## About the Project
+
+
+This is my personal portfolio website, developed using Next.js and Tailwind CSS. It showcases my background, skills, academic projects, and contact information.
+
+
+## Features
+
+
+Home page with personal introduction
+About page with education, skills, and career goals
+Projects page with project category filtering
+Contact page with form validation
+Responsive navigation with mobile menu
+Downloadable resume
+Reusable React components
+Responsive design
+
+
+## Technologies Used
+
+
+Next.js
+React.js
+JavaScript
+Tailwind CSS
+Git and GitHub
+
+
+## Pages
+
+
+**Home** – Introduction and featured projects
+**About** – Biography, education, and skills
+**Projects** – Academic and personal projects
+**Contact** – Contact form with validation
+
 
 ## Getting Started
 
-First, run the development server:
 
-```bash
+Clone the repository:
+bash
+git clone https://github.com/danielowenheartaralan-creator/owen-portfolio.git
+
+
+Open the project folder:
+bash
+cd owen-portfolio
+
+
+Install dependencies:
+bash
+npm install
+
+
+Start the development server:
+bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open http://localhost:3000 in your browser.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+## Developer
 
-To learn more about Next.js, take a look at the following resources:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Daniel Owen Heart N. Aralan**
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+BS Information Technology Student  
+Holy Cross of Davao College
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+GitHub: [danielowenheartaralan-creator](https://github.com/danielowenheartaralan-creator)
+
+
+---
+
+
+Brewing Ideas, Building Dreams ☕
