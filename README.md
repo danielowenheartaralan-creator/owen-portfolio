@@ -7,20 +7,21 @@ Welcome to my personal portfolio! I'm Daniel, an Information Technology student 
 ## About the Project
 
 
-This is my personal portfolio website, developed using Next.js and Tailwind CSS. It showcases my background, skills, academic projects, and contact information.
+This is my personal portfolio website, developed using Next.js, React, and Tailwind CSS. It showcases my background, technical skills, academic projects, and contact information through a responsive coffee-themed design.
 
 
 ## Features
 
 
-Home page with personal introduction
-About page with education, skills, and career goals
-Projects page with project category filtering
-Contact page with form validation
+Home page with personal introduction and profile photo
+About page with biography, education, skills, and career goals
+Projects page with category filtering and search functionality
+Contact page with form validation and character counter
 Responsive navigation with mobile menu
 Downloadable resume
 Reusable React components
-Responsive design
+Responsive layout for desktop and mobile devices
+Interactive buttons and navigation links
 
 
 ## Technologies Used
@@ -31,41 +32,48 @@ React.js
 JavaScript
 Tailwind CSS
 Git and GitHub
+Vercel
 
 
 ## Pages
 
 
-**Home** – Introduction and featured projects
-**About** – Biography, education, and skills
-**Projects** – Academic and personal projects
-**Contact** – Contact form with validation
+**Home** – Personal introduction, profile photo, skills, and featured projects
+**About** – Biography, education, technical skills, and career goals
+**Projects** – Academic and personal projects with search and category filters
+**Contact** – Contact information and validated contact form
 
 
 ## Getting Started
 
 
-Clone the repository:
+### 1. Clone the repository
 bash
 git clone https://github.com/danielowenheartaralan-creator/owen-portfolio.git
 
 
-Open the project folder:
+### 2. Open the project folder
 bash
 cd owen-portfolio
 
 
-Install dependencies:
+### 3. Install dependencies
 bash
 npm install
 
 
-Start the development server:
+### 4. Start the development server
 bash
 npm run dev
 
 
-Open http://localhost:3000 in your browser.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+
+## Live Website
+
+
+[View My Portfolio](https://owen-portfolio-mu.vercel.app/)
 
 
 ## Developer
@@ -84,26 +92,37 @@ GitHub: [danielowenheartaralan-creator](https://github.com/danielowenheartaralan
 ---
 
 
-Brewing Ideas, Building Dreams ☕
+**Brewing Ideas, Building Dreams ☕**
+
 
 ## Screenshots
 
 
 ### Home Page
+
+
 ![Home Page](screenshots/home.png)
 
 
 ### About Page
+
+
 ![About Page](screenshots/about.png)
 
 
 ### Projects Page
+
+
 ![Projects Page](screenshots/projects.png)
 
 
 ### Contact Page
+
+
 ![Contact Page](screenshots/contact.png)
 
 
 ### Mobile Navigation
+
+
 ![Mobile Navigation](screenshots/mobile-navigation.png)
